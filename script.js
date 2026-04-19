@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 3000);
     }
 
-    // Calcula el precio final aplicando descuento si hay cupón
+    // Calcula el precio final aplicando descuento si hay cupon
     function calcularPrecio(valor, cupon) {
         if (cupon === 'DESCUENTO01') {
             return valor * 0.5;
@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', function() {
         idProductoEditando = null;
     }
 
-    // Renderiza todas las tarjetas de productos en el contenedor
+    // Funcion para las tarjetas de productos 
     function mostrarProductos() {
         contenedor.innerHTML = '';
 
@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Maneja el envío del formulario para agregar o editar productos
+    // Funcion para agregar o editar productos
     formulario.addEventListener('submit', function(event) {
         event.preventDefault();
 
